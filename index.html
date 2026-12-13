@@ -78,7 +78,8 @@
       ],
       "sameAs": [
         "https://www.youtube.com/@ClearedDirect",
-        "https://www.instagram.com/cleared_direct_youtube/"
+        "https://www.instagram.com/cleared_direct_youtube/",
+        "https://www.tiktok.com/@cleareddirect_"
       ]
     }
   ]
@@ -176,6 +177,33 @@ a.app-row:hover .go{color:var(--red)}
 .photo-strip img{width:100%;height:240px;object-fit:cover;border:1px solid var(--line);filter:saturate(.92)}
 @media(max-width:820px){.photo-strip{grid-template-columns:1fr}.photo-strip img{height:220px}}
 
+/* podcast */
+.podcast-card{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:center;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--red);padding:48px 52px}
+.podcast-card h2{font-size:clamp(34px,4.4vw,52px);margin:12px 0 18px}
+.podcast-card h2 small{display:block;font-family:var(--body);font-size:15px;font-weight:500;letter-spacing:.04em;text-transform:none;color:var(--muted);margin-top:10px}
+.podcast-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.listen{display:flex;flex-direction:column;gap:12px}
+.listen .label{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:600;margin-bottom:2px}
+.listen .btn{text-align:center}
+@media(max-width:900px){.podcast-card{grid-template-columns:1fr;gap:34px;padding:36px 28px}}
+
+/* speaking */
+.speaking{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.speaking-grid{display:grid;grid-template-columns:420px 1fr;gap:64px;align-items:center;margin-bottom:64px}
+.speaking-grid img{width:100%;border:1px solid var(--line)}
+.speaking-grid p{color:var(--muted);margin-bottom:18px}
+.talks{display:grid;gap:12px;margin-top:26px}
+@media(max-width:900px){.speaking-grid{grid-template-columns:1fr;gap:40px}.speaking-grid img{max-width:420px}}
+.quotes{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.quote{grid-column:span 2;background:var(--panel);border:1px solid var(--line);padding:28px 26px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.quote:nth-child(4),.quote:nth-child(5){grid-column:span 3}
+.quote blockquote{color:var(--text);font-size:16px;line-height:1.6}
+.quote blockquote::before{content:'\201C';display:block;font-family:var(--display);font-size:54px;line-height:.6;color:var(--red);margin-bottom:10px}
+.quote figcaption{font-size:14px;color:var(--muted)}
+.quote figcaption b{display:block;color:#fff;font-weight:600}
+.quotes-note{margin-top:18px;font-size:13px;color:var(--dim)}
+@media(max-width:900px){.quotes{grid-template-columns:1fr}.quote,.quote:nth-child(4),.quote:nth-child(5){grid-column:auto}}
+
 /* partner */
 .partner{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .partner-intro{display:grid;grid-template-columns:1.4fr 1fr;gap:64px;align-items:center;margin-bottom:64px}
@@ -226,6 +254,8 @@ footer .flinks{display:flex;gap:22px}
     <div class="nav-links">
       <a href="#about">About</a>
       <a href="#onair">On Air</a>
+      <a href="#podcast">Podcast</a>
+      <a href="#speaking">Speaking</a>
       <a href="#logbook">Logbook</a>
       <a href="#partner">Partner</a>
       <a href="https://cleared-direct-resources-llc.square.site" target="_blank" rel="noopener">Merch&nbsp;&#8599;</a>
@@ -264,7 +294,7 @@ footer .flinks{display:flex;gap:22px}
     <div class="reveal">
       <div class="eyebrow">The Aviator</div>
       <h2>Equal Parts Elite Training<br>and Raw Passion</h2>
-      <p>Steve Cox is a retired Air Force fighter pilot turned airline captain and adventure-seeking aviator. Over <strong>21 years in the U.S. Air Force</strong> he flew the F-15C Eagle as an instructor pilot and operational test &amp; evaluation pilot, working at the leading edge of advanced flight and weapon systems — and building a proven record in flight test and aviation risk mitigation.</p>
+      <p>Steve Cox is a retired U.S. Air Force Lieutenant Colonel and fighter pilot turned airline captain and adventure-seeking aviator. Over <strong>21 years in the U.S. Air Force</strong> he flew the F-15C Eagle as an instructor pilot and operational test &amp; evaluation pilot, working at the leading edge of advanced flight and weapon systems — and building a proven record in flight test and aviation risk mitigation.</p>
       <p>Today he flies as a <strong>Boeing 737 captain for a major U.S. airline</strong>, owns and flies a 1964 Beechcraft S35 Bonanza, and built — riveted, wired, and test-flew — his own bush plane: the RANS S-21 <strong>&ldquo;Backcountry Bogey.&rdquo;</strong></p>
       <div class="callsign">Callsign &ldquo;FREQ&rdquo; — earned for a few reasons, some of which are still classified.</div>
       <p>A former NCAA D1 swimmer at Cal Poly who grew up in Southern California, Steve survived the ditching of his first Bonanza in the Columbia River in 2020 — an experience that sharpened his lifelong obsession with flight safety. He holds a <strong>Master&rsquo;s degree in Aviation Safety</strong>, mentors young pilots, and shares it all through the lens of his channel, <strong>Cleared Direct</strong>.</p>
@@ -290,6 +320,11 @@ footer .flinks{display:flex;gap:22px}
           <span class="what">iCrime with Elizabeth Vargas<small>On-air aviation expert — the Trevor Jacob intentional-crash episode</small></span>
           <span class="go">View &#8599;</span>
         </a>
+        <a class="app-row" href="#podcast">
+          <span class="kind">Podcast &middot; Host</span>
+          <span class="what">The 30,000-Foot View<small>Steve&rsquo;s own weekly(+) news show through an aviation lens</small></span>
+          <span class="go">Listen &darr;</span>
+        </a>
         <a class="app-row" href="https://podcasts.apple.com/us/podcast/episode-174-fighter-pilot-lessons-backcountry-flying/id1554483505?i=1000762546709" target="_blank" rel="noopener">
           <span class="kind">Podcast</span>
           <span class="what">The Helicopter Podcast — Ep. 174<small>Fighter Pilot Lessons, Backcountry Flying, and a Water Ditching</small></span>
@@ -305,14 +340,82 @@ footer .flinks{display:flex;gap:22px}
           <span class="what">Pilot to Pilot<small>Backcountry Flying Adventures: Embracing the Freedom</small></span>
           <span class="go">Listen &#8599;</span>
         </a>
-        <div class="app-row">
+        <a class="app-row" href="#speaking">
           <span class="kind">Keynotes</span>
           <span class="what">Speaking Engagements<small>Epic Aircraft Fly-In with Trent Palmer (Sept 2025) &middot; Patagonia Bush Pilot Fly-In, Argentina &middot; classified fighter test operations</small></span>
-          <span class="go"></span>
-        </div>
+          <span class="go">More &darr;</span>
+        </a>
       </div>
     </div>
     <img class="reveal" src="assets/f15-flightsuit.jpg" alt="Lt Col Steve Cox in flight suit beside an F-15C" width="726" height="1100" loading="lazy" decoding="async">
+  </div>
+</section>
+
+<section id="podcast" class="podcast">
+  <div class="wrap">
+    <div class="podcast-card reveal">
+      <div>
+        <div class="eyebrow">The Podcast</div>
+        <h2>The 30,000-Foot View<small>with Steve Cox, of Cleared Direct &middot; new episodes weekly</small></h2>
+        <p class="lead">A weekly(+) news show through an aviation lens.</p>
+      </div>
+      <div class="listen">
+        <span class="label">Listen &amp; Subscribe</span>
+        <a class="btn" href="https://podcasts.apple.com/us/podcast/the-30-000-foot-view/id6846173275" target="_blank" rel="noopener">Apple Podcasts &#8599;</a>
+        <a class="btn ghost" href="https://open.spotify.com/show/2sW2wOVV0SxYA6JAdtJQfH" target="_blank" rel="noopener">Spotify &#8599;</a>
+        <a class="btn ghost" href="https://www.youtube.com/playlist?list=PLA7iiIxAFGSQ" target="_blank" rel="noopener">YouTube &#8599;</a>
+        <a class="btn ghost" href="https://anchor.fm/s/11b51b6a4/podcast/rss" target="_blank" rel="noopener">RSS Feed &#8599;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="speaking" class="speaking">
+  <div class="wrap">
+    <div class="speaking-grid">
+      <div class="reveal" style="display:grid;gap:14px">
+        <img src="assets/speaking-briefing.jpg" alt="Steve Cox, in flight suit, giving a leadership briefing to a room of business owners" width="1100" height="1067" loading="lazy" decoding="async">
+        <img src="assets/f15-handshake.jpg" alt="Steve Cox shaking hands with a fellow pilot on the flight line in front of an F-15" width="1400" height="930" loading="lazy" decoding="async">
+      </div>
+      <div class="reveal">
+        <div class="eyebrow">Speaking</div>
+        <h2>Lessons From<br>the Debrief</h2>
+        <p class="lead">Before Cleared Direct was a YouTube channel, it was a small leadership and safety practice. Steve spoke to business owners about how fighter squadrons plan, brief, fly, and then debrief honestly, and how that habit of owning mistakes can help any team improve.</p>
+        <p>He still speaks at aviation events. Recent talks include the Epic Aircraft Fly-In with Trent Palmer and a bush-pilot fly-in in Patagonia, Argentina.</p>
+        <div class="talks">
+          <div class="topic"><b>Fighter Mission Leadership</b>Plan, brief, execute, debrief: the fighter squadron&rsquo;s cycle, and the candid debrief culture that makes it work.</div>
+          <div class="topic"><b>Safety Management</b>Policy, risk assessment, assurance, and promotion: the aviation Safety Management System, made practical for any organization. Drawn from Steve&rsquo;s time as chief of flight safety for the 33rd Fighter Wing and the 142nd Wing, and as the Air National Guard&rsquo;s F-15C weapon system safety lead.</div>
+          <div class="topic"><b>Aviation, Up Close</b>Flight test, the airline flight deck, and backcountry strips: stories and lessons from across aviation.</div>
+        </div>
+      </div>
+    </div>
+    <div class="eyebrow reveal" style="margin-bottom:22px">What Attendees Said</div>
+    <div class="quotes">
+      <figure class="quote reveal">
+        <blockquote>Authentic, awesome leadership concepts, ideas, processes, etc. All without the clouding or jargon associated with many business coaching presentations.</blockquote>
+        <figcaption><b>Max Blomberg</b>President, Meissner Advanced Asymmetric Research Center</figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <blockquote>I really enjoyed being able to see business through the eyes of the Air Force. I took away a lot of great tools and ideas!</blockquote>
+        <figcaption><b>Katelyn Kaney</b>President, Cattaneo Bros. Fine Jerky, Meats, Dried Goods</figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <blockquote>Fighter pilots are an elite division of the military and thus can provide outstanding insight into how to run an organization. Freq did that in spades.</blockquote>
+        <figcaption><b>Bart Devaney</b>President, Sunset North Car Wash</figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <blockquote>Steve provided a great presentation of a VERY valuable process, EXCELLENT! Wish he worked at MGE!</blockquote>
+        <figcaption><b>Michaeljoe Goldstein</b>CEO, MGE Underground, Inc.</figcaption>
+      </figure>
+      <figure class="quote reveal">
+        <blockquote>Freq is such a natural. Very unique, insightful content.</blockquote>
+        <figcaption><b>Naomi Neilson</b>CEO, Native Trails, Inc.</figcaption>
+      </figure>
+    </div>
+    <p class="quotes-note reveal">Comments from business owners after Steve&rsquo;s Fighter Pilot Leadership talks.</p>
+    <div class="yt-btn-row reveal">
+      <a class="btn" href="mailto:steve@cleared.direct?subject=Speaking%20Inquiry%20—%20Steve%20Cox">Invite Steve to Speak</a>
+    </div>
   </div>
 </section>
 
@@ -320,7 +423,7 @@ footer .flinks{display:flex;gap:22px}
   <div class="wrap">
     <div class="eyebrow reveal">The Logbook</div>
     <h2 class="reveal">6,500+ Hours.<br>One Obsession.</h2>
-    <p class="lead reveal" style="margin-bottom:40px">Licensed on his 21st birthday &mdash; October 22, 1997 &mdash; Steve has logged over <span id="stat-total-hours-2">6,500</span> hours across everything from fabric-and-tube taildraggers to frontline fighters.</p>
+    <p class="lead reveal" style="margin-bottom:40px">A licensed pilot since 1997, Steve has logged over <span id="stat-total-hours-2">6,500</span> hours across everything from fabric-and-tube taildraggers to frontline fighters.</p>
     <div class="reveal">
       <div class="row">
         <div class="ac"><small>Military</small>F-15C Eagle</div>
@@ -416,6 +519,7 @@ footer .flinks{display:flex;gap:22px}
     <div class="socials">
       <a href="https://www.youtube.com/@ClearedDirect" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.instagram.com/cleared_direct_youtube/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@cleareddirect_" target="_blank" rel="noopener">TikTok</a>
     </div>
   </div>
 </section>
